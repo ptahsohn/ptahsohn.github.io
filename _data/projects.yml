@@ -3,8 +3,14 @@
 #   link (live demo or write-up, optional), tags (list, optional), status (optional)
 # Newest first. The page renders these in order.
 
-- name: ptahsohn.github.io
-  summary: This site. Plain Jekyll on GitHub Pages, with projects driven from a single YAML file so each new repo is a four-line change.
-  repo: ptahsohn.github.io
-  tags: [Jekyll, GitHub Pages]
+- name: Microsoft AutoUpdate Remover
+  summary: A reversible macOS tool that switches off Microsoft AutoUpdate for Office, keeps a backup so updates can be turned back on, and sets a monthly Patch Tuesday reminder so security fixes still get installed on your schedule.
+  repo: mau-remover
+  tags: [macOS, Bash, Python tests, GitHub Actions]
+  status: v2.2
+
+- name: Adal Eye Clinic website
+  summary: Website for an ophthalmology and optometry clinic in Nairobi CBD, with services, clinic story and one-tap WhatsApp booking, designed to work well on mobile. Built through Bhakitah Tech Solutions.
+  link: https://adaleyeclinic.co.ke/
+  tags: [Web, Mobile-first, WhatsApp booking]
   status: Live
