@@ -1,0 +1,151 @@
+---
+layout: default
+title: CahVeil
+description: CahVeil is a macOS menu bar app locker that hides protected apps behind one Touch ID or password unlock card. Inspiration, release notes and roadmap.
+permalink: /cahveil/
+---
+<section class="hero">
+  <p class="eyebrow">Project · macOS · Swift</p>
+  <h1>CahVeil</h1>
+  <p class="lede">
+    A menu bar app locker for macOS. Pick the apps you want private, and CahVeil hides them until you
+    unlock with Touch ID or your Mac password.
+  </p>
+  <p>
+    <a class="button" href="https://github.com/{{ site.author.github }}/cahveil/releases">Download 0.1.0</a>
+    <a class="button ghost" href="https://github.com/{{ site.author.github }}/cahveil">View source</a>
+  </p>
+  <ul class="tags">
+    <li>macOS 13+</li><li>Swift &amp; SwiftUI</li><li>LocalAuthentication</li><li>Menu bar app</li><li>Inspired by MakLock</li>
+  </ul>
+</section>
+
+<section id="inspiration">
+  <h2>Why I built it</h2>
+  <p>
+    WhatsApp on the Mac has no built-in lock. Anyone who sits at an unlocked laptop can read every chat.
+    I wanted a way to keep a handful of apps private without locking the whole Mac.
+  </p>
+  <p>
+    The idea comes from <a href="https://github.com/dutkiewiczmaciej/MakLock">MakLock</a> by Maciej Dutkiewicz,
+    an MIT-licensed open-source app locker. MakLock proved the approach: watch for protected apps launching, cover them,
+    and ask for Touch ID. I wanted to take it further with a roadmap of my own, so I started a personal capstone
+    project, first called VaultLock, then CahVaultLock, and now CahVeil. MakLock's licence is kept in the source tree,
+    and CahVeil's code is its own.
+  </p>
+</section>
+
+<section id="features">
+  <h2>What 0.1.0 does</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Hides locked apps</h3>
+      <p>When you open a protected app, CahVeil hides it straight away, so its windows never flash on screen. New windows (Cmd+N) stay hidden too.</p>
+    </article>
+    <article class="card">
+      <h3>One unlock card</h3>
+      <p>A single card asks for Touch ID, with your Mac password as the fallback. Unlock and the app comes back exactly where you left it.</p>
+    </article>
+    <article class="card">
+      <h3>Keyboard guard</h3>
+      <p>While an app is locked, keystrokes go to CahVeil, not to the app behind it. This also covers apps opened from a full-screen Space.</p>
+    </article>
+    <article class="card">
+      <h3>Relock</h3>
+      <p>A per-app Relock switch decides whether an app locks again when you move away from it, or stays unlocked for the rest of the session.</p>
+    </article>
+    <article class="card">
+      <h3>Card only or Blackout</h3>
+      <p>Choose per app whether you see just the unlock card or a full blackout behind it.</p>
+    </article>
+    <article class="card">
+      <h3>Menu bar panel</h3>
+      <p>Add and remove protected apps, flip their switches and pause protection from one compact panel. There is no Dock icon.</p>
+    </article>
+  </div>
+</section>
+
+<section id="release">
+  <h2>Release info</h2>
+  <dl class="facts">
+    <dt>Version</dt><dd>0.1.0 (foundation release)</dd>
+    <dt>Requires</dt><dd>macOS 13 Ventura or later. Touch ID is optional; the Mac password always works.</dd>
+    <dt>Install</dt><dd>Open the DMG and drag <strong>CahVeil.app</strong> to Applications.</dd>
+    <dt>Signing</dt><dd>Unsigned and not notarized. I don't have a paid Apple Developer account yet.</dd>
+    <dt>Source</dt><dd><a href="https://github.com/{{ site.author.github }}/cahveil">github.com/{{ site.author.github }}/cahveil</a></dd>
+  </dl>
+
+  <div class="note">
+    <h3>First launch</h3>
+    <ol>
+      <li>Because the app is unsigned, macOS will block the first launch. Open <strong>System Settings → Privacy &amp; Security</strong> and choose <strong>Open Anyway</strong>.</li>
+      <li>On macOS 27.3 and later, CahVeil needs the <strong>System &amp; App Protection Override</strong> grant to hide other apps. In <strong>System Settings → Privacy &amp; Security → System &amp; App Protection Override</strong>, choose <strong>Choose Apps</strong>, add CahVeil and set it to <strong>Always</strong>.</li>
+      <li>Rebuilding or replacing an unsigned app can reset these grants. If locking stops working after an update, check them again.</li>
+    </ol>
+  </div>
+
+  <h3>Honest limits</h3>
+  <ul class="highlights">
+    <li>CahVeil keeps casual eyes out of your apps. It does not protect against an administrator, someone with root, or malware running as you.</li>
+    <li>Notification previews from a locked app can still appear. Turn previews off in macOS Notification settings for the apps you protect.</li>
+    <li>Face and voice unlock are not in this release. Touch ID and your Mac password are the only ways in.</li>
+  </ul>
+</section>
+
+<section id="roadmap">
+  <h2>Roadmap</h2>
+  <p class="muted">Each milestone has to pass its test gate, including a list of bypass attempts, before the version number moves.</p>
+  <ol class="timeline">
+    <li>
+      <span class="milestone">0.1</span>
+      <div>
+        <h3>Stabilise the foundation <span class="status">Released</span></h3>
+        <p>Hide-and-curtain locking that blocks typing and new windows, one unlock card with Touch ID or password, a keyboard guard for full-screen apps, per-app relock, and the menu bar panel. Under the hood, lock decisions start moving into a testable policy engine.</p>
+      </div>
+    </li>
+    <li>
+      <span class="milestone">0.2</span>
+      <div>
+        <h3>Dependable policy core</h3>
+        <p>One global security profile with <strong>Home</strong>, <strong>Office</strong> and <strong>Strict</strong> presets and per-app overrides. Relock on sleep, wake, screen lock and idle, with per-app relock rules. Launch at login, and the security events store that later features write into.</p>
+      </div>
+    </li>
+    <li>
+      <span class="milestone">0.3</span>
+      <div>
+        <h3>Control and recovery</h3>
+        <p>Tamper resistance through a LaunchAgent that relaunches CahVeil if it's killed, with a transparent, authenticated way to uninstall. A Quick Lock shortcut that locks everything at once, weekly schedules, and an activity history screen.</p>
+      </div>
+    </li>
+    <li>
+      <span class="milestone">0.4</span>
+      <div>
+        <h3>Evidence and stronger credentials</h3>
+        <p>An opt-in intruder snapshot: one still photo after three failed attempts, stored encrypted on the Mac for seven days by default, never uploaded. An optional CahVeil password with a recovery flow.</p>
+      </div>
+    </li>
+    <li>
+      <span class="milestone">0.5</span>
+      <div>
+        <h3>Advanced policy and research</h3>
+        <p>Temporary exceptions with expiry, per-window shields, trusted-network rules, optional close-on-quit, and a feasibility study on masking notification content, shipped only where it works.</p>
+      </div>
+    </li>
+    <li>
+      <span class="milestone">0.6</span>
+      <div>
+        <h3>Face recognition prototype</h3>
+        <p>Experimental face unlock, on the device only and off by default, as a convenience next to Touch ID rather than a replacement. It ships only if measured false-accept rates and liveness checks pass.</p>
+      </div>
+    </li>
+  </ol>
+  <p class="muted">Out of scope: voice unlock (a recording can fool it), cloud sync, and protection against an administrator or root.</p>
+</section>
+
+<section id="credits">
+  <h2>Credits</h2>
+  <p>
+    Inspired by <a href="https://github.com/dutkiewiczmaciej/MakLock">MakLock</a> © Maciej Dutkiewicz, released under the MIT License.
+    Built by {{ site.author.name }} in {{ site.author.location }}. <a href="{{ '/#projects' | relative_url }}">← Back to all projects</a>
+  </p>
+</section>

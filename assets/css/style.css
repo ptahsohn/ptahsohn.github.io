@@ -59,3 +59,28 @@ h3 { font-size: 1.1rem; margin: 1.25rem 0 .5rem; }
   .site-header ul li:nth-child(4) { display: none; }
   .grid-2 { grid-template-columns: 1fr; }
 }
+
+/* Project pages (e.g. /cahveil/) */
+.button { display: inline-block; background: var(--accent); color: var(--bg); font-weight: 600;
+  border: 1px solid var(--accent); border-radius: 8px; padding: .5rem 1rem; margin: .25rem .5rem .25rem 0; }
+.button:hover { text-decoration: none; opacity: .9; }
+.button.ghost { background: transparent; color: var(--accent); }
+.status { font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--accent); border: 1px solid var(--accent); border-radius: 4px; padding: 0 .35rem; margin-left: .4rem; vertical-align: middle; }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: .4rem 1.25rem; margin: 1rem 0; }
+.facts dt { font-weight: 600; }
+.facts dd { margin: 0; }
+.note { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  border-radius: 8px; padding: .25rem 1.25rem 1rem; margin: 1.5rem 0; }
+.note ol { padding-left: 1.2rem; margin: 0; }
+.note li { margin: .4rem 0; }
+.timeline { list-style: none; padding: 0; margin: 1.25rem 0; }
+.timeline li { display: grid; grid-template-columns: 3.5rem 1fr; gap: 1rem; padding: .75rem 0; border-top: 1px solid var(--line); }
+.timeline li:first-child { border-top: 0; }
+.timeline h3 { margin-top: .1rem; }
+.timeline p { margin: .25rem 0 0; }
+.milestone { font-weight: 700; font-size: 1.3rem; color: var(--accent); }
+@media (max-width: 640px) {
+  .facts { grid-template-columns: 1fr; gap: .1rem; }
+  .facts dd { margin-bottom: .6rem; }
+}
