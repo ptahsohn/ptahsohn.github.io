@@ -3,6 +3,13 @@
 #   link (live demo or write-up, optional), tags (list, optional), status (optional)
 # Newest first. The page renders these in order.
 
+- name: CahVeil
+  summary: A macOS menu bar app locker. Locked apps like WhatsApp are hidden behind one unlock card that takes Touch ID or your Mac password, with a keyboard guard for full-screen apps and per-app relock. Inspired by MakLock; roadmap runs to tamper resistance, intruder snapshots and per-app policies.
+  link: /cahveil/
+  repo: cahveil
+  tags: [macOS, Swift, SwiftUI, Touch ID, Security]
+  status: v0.1.0
+
 - name: Microsoft AutoUpdate Remover
   summary: A reversible macOS tool that switches off Microsoft AutoUpdate for Office, keeps a backup so updates can be turned back on, and sets a monthly Patch Tuesday reminder so security fixes still get installed on your schedule.
   repo: mau-remover
