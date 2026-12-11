@@ -1,0 +1,10 @@
+# Add a project by copying one block below. Fields:
+#   name (required), summary (required), repo (GitHub repo name, optional),
+#   link (live demo or write-up, optional), tags (list, optional), status (optional)
+# Newest first. The page renders these in order.
+
+- name: ptahsohn.github.io
+  summary: This site. Plain Jekyll on GitHub Pages, with projects driven from a single YAML file so each new repo is a four-line change.
+  repo: ptahsohn.github.io
+  tags: [Jekyll, GitHub Pages]
+  status: Live

@@ -1,0 +1,54 @@
+- org: Mastercard
+  period: Aug 2021 – Present
+  roles:
+    - title: Manager, Products, Growth Segments (Community Pass)
+      period: Nov 2024 – Present
+    - title: Manager, Product Development, Community Pass Data Services & Solutions
+      period: Mar 2024 – Nov 2024
+    - title: Manager, Product Development, Community Pass Products
+      period: Mar 2023 – Mar 2024
+    - title: Manager, Product Development, Platforms
+      period: Aug 2021 – Mar 2023
+  highlights:
+    - Led standardization of 4 core platform data domains (location hierarchies, units of measure, crops, commodities) for deployments across Kenya, Tanzania, Uganda, Ethiopia and India, cutting duplicate market-specific builds.
+    - Defined buyer payment and marketplace transaction models with service-fee monetization, automated settlement and three payment rail types (card, account-to-account, local PSPs).
+    - Delivered regulatory, privacy and security work, including EU Deforestation Regulation (EUDR) geo-location compliance, unblocking expansion into regulated markets.
+    - Owned UAT, migration and production readiness for major platform releases across Product, Engineering, QA, TPM and market teams.
+    - Community Pass gives rural and underserved people an offline-capable digital credential (QR or low-cost card, biometric or PIN authentication) used across payment and non-payment services.
+
+- org: Mezzanine Ware
+  period: Mar 2018 – Aug 2021
+  roles:
+    - title: Business Support Manager
+      period: Mar 2018 – Aug 2021
+  highlights:
+    - Shaped Connected Farmer Plus in Tanzania and Uganda, connecting 40,000+ profiled farmers to 70 input distributors, an insurer, 3 off-takers and 100+ digital village advisers.
+    - Wrote business and technical requirements for e-subsidy systems with government bodies in Kenya and Ethiopia, including a national farmer subsidy program running in 38 counties.
+    - Led proposals and delivery for UNCDF, Unilever Kenya, Oxfam, WFP and county governments.
+
+- org: Mtandao Group · VoSpine · Tamarix
+  period: Nov 2014 – Mar 2018
+  roles:
+    - title: CTO, VoSpine
+      period: Nov 2015 – Mar 2018
+    - title: Operational Manager & Business Analyst, Mtandao Group
+      period: Nov 2016 – Mar 2018
+    - title: Business Analyst, Tamarix
+      period: Nov 2014 – Mar 2018
+  highlights:
+    - Chose platforms and deployment stacks, set up QA and testing regimes, and led requirements, UAT and training across start-up products.
+
+- org: Early career
+  period: 2012 – 2014
+  roles:
+    - title: Team Lead, Digital Matatus (University of Nairobi)
+      period: 2012 – 2014
+    - title: Project Coordinator, Institute for Transportation & Development Policy
+      period: 2013 – 2014
+    - title: Windows Phone Trainer, C4D Lab, University of Nairobi
+      period: 2013 – 2014
+    - title: QA Analyst, Software Group
+      period: 2014
+  highlights:
+    - Led field collection and publication of Nairobi's matatu (minibus) transit network as open data.
+    - Microsoft 4Afrika AppStar award.

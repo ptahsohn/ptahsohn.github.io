@@ -1,0 +1,94 @@
+---
+layout: default
+---
+<section class="hero" id="about">
+  <p class="eyebrow">Product leader · Digital payments &amp; inclusion · Nairobi</p>
+  <h1>Peterson Kamiri</h1>
+  <p class="lede">
+    I build platforms that bring payments, credit and market access to people the formal economy
+    usually misses: smallholder farmers, rural buyers and the businesses that serve them.
+    Today that's Mastercard Community Pass, deployed across East Africa and South Asia.
+  </p>
+  <p>
+    I started out writing Windows Phone apps and mapping Nairobi's matatu routes as open data,
+    spent a decade turning messy field requirements into shipped products across agritech, health
+    and fintech, and I'm now a PhD candidate in Computer Science at the University of Nairobi.
+    This site is where the hands-on side of that work lives.
+  </p>
+  <ul class="tags">
+    <li>Product strategy</li><li>Digital payments</li><li>Platform data standards</li>
+    <li>Regulatory &amp; privacy compliance</li><li>Agile delivery (SAFe)</li><li>LLM agents &amp; RAG</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="muted">Code and write-ups I've published. This list grows as I commit.</p>
+  <div class="cards">
+    {% for p in site.data.projects %}
+    <article class="card">
+      <h3>
+        {% if p.link %}<a href="{{ p.link }}">{{ p.name }}</a>
+        {% elsif p.repo %}<a href="https://github.com/{{ site.author.github }}/{{ p.repo }}">{{ p.name }}</a>
+        {% else %}{{ p.name }}{% endif %}
+        {% if p.status %}<span class="status">{{ p.status }}</span>{% endif %}
+      </h3>
+      <p>{{ p.summary }}</p>
+      {% if p.tags %}<ul class="tags small">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+      {% if p.repo %}<a class="repo" href="https://github.com/{{ site.author.github }}/{{ p.repo }}">View source →</a>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  {% for job in site.data.experience %}
+  <article class="job">
+    <header>
+      <h3>{{ job.org }}</h3>
+      <span class="muted">{{ job.period }}</span>
+    </header>
+    <ul class="roles">
+      {% for r in job.roles %}<li><strong>{{ r.title }}</strong> <span class="muted">· {{ r.period }}</span></li>{% endfor %}
+    </ul>
+    {% if job.highlights %}
+    <ul class="highlights">
+      {% for h in job.highlights %}<li>{{ h }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+
+<section id="credentials">
+  <h2>Credentials</h2>
+  <div class="grid-2">
+    <div>
+      <h3>Certifications</h3>
+      <ul class="plain">
+        {% for c in site.data.credentials.certifications %}
+        <li>
+          {% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}
+          {% if c.issuer %}<span class="muted">· {{ c.issuer }}{% if c.year %}, {{ c.year }}{% endif %}</span>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+      <h3>Education</h3>
+      <ul class="plain">
+        {% for e in site.data.credentials.education %}
+        <li><strong>{{ e.degree }}</strong><br><span class="muted">{{ e.school }}{% if e.period %} · {{ e.period }}{% endif %}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h3>Recent technical learning</h3>
+      <dl class="themes">
+        {% for t in site.data.credentials.learning_themes %}
+        <dt>{{ t.theme }}</dt><dd>{{ t.items }}</dd>
+        {% endfor %}
+      </dl>
+      <p class="muted">Full list of 70+ course badges on <a href="https://www.credly.com/users/{{ site.author.credly }}">Credly</a>.</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+# Site settings. GitHub Pages builds this with Jekyll automatically; no local build needed.
+title: Peterson Kamiri
+description: Product leader building digital payments and inclusion platforms for emerging markets.
+url: "https://ptahsohn.github.io"
+baseurl: ""
+lang: en
+
+author:
+  name: Peterson Kamiri
+  location: Nairobi, Kenya
+  github: ptahsohn
+  linkedin: kamiripm
+  credly: kamiripm
+
+exclude:
+  - README.md
