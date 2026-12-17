@@ -8,7 +8,7 @@
   link: /minipomo/
   repo: MiniPomo
   tags: [macOS, Tauri, Rust, React, SQLite]
-  status: v1.11.0
+  status: v1.11.1
 
 - name: CahVeil
   summary: A macOS menu bar app locker. Locked apps like WhatsApp are hidden behind one unlock card that takes Touch ID or your Mac password, with a keyboard guard for full-screen apps and per-app relock. Inspired by MakLock; roadmap runs to tamper resistance, intruder snapshots and per-app policies.
