@@ -3,12 +3,12 @@
 #   link (live demo or write-up, optional), tags (list, optional), status (optional)
 # Newest first. The page renders these in order.
 
-- name: Pomodoro Lovers
-  summary: A macOS focus timer that lives in the menu bar, forked from the open-source Pomatez. Adds a click-to-open menu bar panel, a time extender, a saved history of finished tasks, a productivity report, custom shortcuts and nine focus helpers, from Do Not Disturb and drift checks to an on-device AI coach.
-  link: /pomodoro-lovers/
-  repo: Pomodoro-lovers
+- name: MiniPomo
+  summary: A small Pomodoro timer that lives in the Mac menu bar, built on the open-source Pomatez. Adds a click-to-open menu bar panel, a time extender, a saved history of finished tasks, a productivity report, custom shortcuts, a calm Paper design and nine focus helpers, from Do Not Disturb and drift checks to an on-device AI coach.
+  link: /minipomo/
+  repo: MiniPomo
   tags: [macOS, Tauri, Rust, React, SQLite]
-  status: In testing
+  status: v1.11.0
 
 - name: CahVeil
   summary: A macOS menu bar app locker. Locked apps like WhatsApp are hidden behind one unlock card that takes Touch ID or your Mac password, with a keyboard guard for full-screen apps and per-app relock. Inspired by MakLock; roadmap runs to tamper resistance, intruder snapshots and per-app policies.

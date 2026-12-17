@@ -1,136 +1,17 @@
 ---
-layout: default
-title: Pomodoro Lovers
-description: Pomodoro Lovers is a macOS focus timer that lives in the menu bar, with a time extender, task history, a productivity report and on-device focus helpers. A fork of the open-source Pomatez.
+layout: null
 permalink: /pomodoro-lovers/
 ---
-<section class="hero">
-  <p class="eyebrow">Project · macOS · Tauri &amp; Rust</p>
-  <h1>Pomodoro Lovers</h1>
-  <p class="lede">
-    A Pomodoro focus timer for the Mac that lives in the menu bar. It remembers what you finished,
-    tells you how your week went, and quietly helps you stay on the task in front of you.
-  </p>
-  <p>
-    <a class="button" href="https://github.com/{{ site.author.github }}/Pomodoro-lovers">View source</a>
-    <a class="button ghost" href="https://github.com/zidoro/pomatez">Original Pomatez</a>
-  </p>
-  <ul class="tags">
-    <li>macOS 13+</li><li>Tauri</li><li>Rust</li><li>React &amp; TypeScript</li><li>SQLite</li><li>Fork of Pomatez</li>
-  </ul>
-</section>
-
-<section id="background">
-  <h2>Why I built it</h2>
-  <p>
-    I used <a href="https://github.com/zidoro/pomatez">Pomatez</a> for my own focus sessions and liked it, but I kept
-    wanting things it didn't have yet: a menu bar timer I could reach without opening a window, a way to add a few
-    minutes when I was nearly done, and some record of what I actually got through. Several of those were already on
-    Pomatez's own roadmap.
-  </p>
-  <p>
-    So I forked it. Pomodoro Lovers keeps Pomatez's look and timer flow, and rebuilds the rest as a Mac-only app:
-    the Electron shell is gone in favour of Tauri, the countdown now runs in a Rust timer engine that keeps time from
-    a fixed end point rather than counting ticks, and session and task history are stored in SQLite on the Mac.
-  </p>
-</section>
-
-<section id="features">
-  <h2>What I added</h2>
-  <div class="cards">
-    <article class="card">
-      <h3>Menu bar panel</h3>
-      <p>Click the menu bar icon and a translucent panel drops down under it with the timer, controls, today's numbers and your tasks. No need to open the main window.</p>
-    </article>
-    <article class="card">
-      <h3>Out of the Dock</h3>
-      <p>Close the window to the menu bar and the app leaves the Dock too, so it stays out of the way until you need it.</p>
-    </article>
-    <article class="card">
-      <h3>Time extender</h3>
-      <p>Nearly done when the bell goes? Add +1, +5 or +10 minutes from the panel, +5 from the main window, or use a shortcut. Extra time is capped at two hours and saved with the session.</p>
-    </article>
-    <article class="card">
-      <h3>Tasks database</h3>
-      <p>Every task you mark done is saved to a local SQLite database (undo takes it back). The Stats tab lists your finished tasks so you can search them or remove them.</p>
-    </article>
-    <article class="card">
-      <h3>Productivity report</h3>
-      <p>The Stats tab shows today, the last seven days, your streak, completion rate, best day and a one-line summary of how it's going. Today's numbers also appear in the panel.</p>
-    </article>
-    <article class="card">
-      <h3>Customizable shortcuts</h3>
-      <p>Six system-wide shortcuts you can change in Settings: show the app, hide it, open the panel, start or pause, skip a phase and extend the timer.</p>
-    </article>
-  </div>
-</section>
-
-<section id="focus-helpers">
-  <h2>Focus helpers</h2>
-  <p class="muted">Nine optional helpers that work alongside the timer. Each can be switched on or off in Settings.</p>
-  <div class="cards">
-    <article class="card">
-      <h3>Focus shield</h3>
-      <p>When a focus session starts, the app can hide the apps you've marked as distracting and run a macOS Shortcut that turns on Do Not Disturb, then turn it off again when the session ends.</p>
-    </article>
-    <article class="card">
-      <h3>Drift check</h3>
-      <p>If you spend about a minute in a distracting app during focus, a gentle notification brings you back. The drift time is saved with the session.</p>
-    </article>
-    <article class="card">
-      <h3>Away = paused</h3>
-      <p>Step away from the Mac for a few minutes (five by default) during focus and the timer pauses and gives that time back, with a "welcome back" when you return.</p>
-    </article>
-    <article class="card">
-      <h3>Intention and recap</h3>
-      <p>Write one line on what you mean to do before a pomodoro, then rate how it went from 1 to 4 afterwards. Both are kept with the session.</p>
-    </article>
-    <article class="card">
-      <h3>Smart length</h3>
-      <p>Looks at the last 30 days. If you often extend, it suggests a longer focus time; if you often stop early, a shorter one. Stats also shows your best hours.</p>
-    </article>
-    <article class="card">
-      <h3>Calendar aware</h3>
-      <p>With your permission, it checks your calendar and warns you when a meeting starts before the pomodoro would end.</p>
-    </article>
-    <article class="card">
-      <h3>On-device AI coach</h3>
-      <p>Uses Apple's on-device model to split a big task into steps and to write a short weekly reflection. Nothing leaves the Mac. Needs a Mac with Apple Intelligence.</p>
-    </article>
-    <article class="card">
-      <h3>Soundscape</h3>
-      <p>Rain, brown noise or pink noise during focus, generated in the app rather than streamed, with its own volume.</p>
-    </article>
-    <article class="card">
-      <h3>Progress ring</h3>
-      <p>The menu bar icon fills with a ring as the session runs, so a glance at the top of the screen tells you how far along you are.</p>
-    </article>
-  </div>
-</section>
-
-<section id="status">
-  <h2>Status</h2>
-  <dl class="facts">
-    <dt>Stage</dt><dd>In testing on my own Mac. There's no download yet; build it from source.</dd>
-    <dt>Requires</dt><dd>macOS 13 Ventura or later. The AI coach needs Apple Intelligence; everything else works without it.</dd>
-    <dt>Tests</dt><dd>36 Rust tests and 36 renderer tests, run with <code>yarn test</code>.</dd>
-    <dt>Source</dt><dd><a href="https://github.com/{{ site.author.github }}/Pomodoro-lovers">github.com/{{ site.author.github }}/Pomodoro-lovers</a></dd>
-  </dl>
-  <h3>Honest limits</h3>
-  <ul class="highlights">
-    <li>Mac only. Pomatez runs on Windows and Linux too; this fork doesn't.</li>
-    <li>Do Not Disturb is switched through two Shortcuts you create once ("Pomodoro Lovers Focus On" and "Focus Off"), because macOS has no public switch for it.</li>
-    <li>A running timer isn't restored if you quit the app mid-session, and a phase cut short by quitting isn't logged yet.</li>
-  </ul>
-</section>
-
-<section id="credits">
-  <h2>Credits</h2>
-  <p>
-    Pomodoro Lovers is a fork of <a href="https://github.com/zidoro/pomatez">Pomatez</a> by Roldan Montilla Jr and its
-    contributors, used under the MIT License (© 2024 Roldan Montilla Jr). The original design, timer flow and much of
-    the interface are theirs, and the licence is kept in the source tree. The Mac rebuild and the features above are my
-    additions. Built by {{ site.author.name }} in {{ site.author.location }}.
-    <a href="{{ '/#projects' | relative_url }}">← Back to all projects</a>
-  </p>
-</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MiniPomo · Peterson Kamiri</title>
+  <link rel="canonical" href="{{ '/minipomo/' | relative_url }}">
+  <meta http-equiv="refresh" content="0; url={{ '/minipomo/' | relative_url }}">
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <p>Pomodoro Lovers is now MiniPomo. <a href="{{ '/minipomo/' | relative_url }}">Go to the MiniPomo page</a>.</p>
+</body>
+</html>
