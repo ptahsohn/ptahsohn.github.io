@@ -12,7 +12,7 @@ permalink: /cahveil/
     unlock with Touch ID or your Mac password.
   </p>
   <p>
-    <a class="button" href="https://github.com/{{ site.author.github }}/cahveil/releases/latest">Download 0.1.1</a>
+    <a class="button" href="https://github.com/{{ site.author.github }}/cahveil/releases/latest">Download 0.1.2</a>
     <a class="button ghost" href="https://github.com/{{ site.author.github }}/cahveil">View source</a>
   </p>
   <ul class="tags">
@@ -36,7 +36,7 @@ permalink: /cahveil/
 </section>
 
 <section id="features">
-  <h2>What 0.1.1 does</h2>
+  <h2>What 0.1.2 does</h2>
   <div class="cards">
     <article class="card">
       <h3>Hides locked apps</h3>
@@ -52,7 +52,7 @@ permalink: /cahveil/
     </article>
     <article class="card">
       <h3>Relock</h3>
-      <p>A per-app Relock switch decides whether an app locks again when you move away from it, or stays unlocked for the rest of the session.</p>
+      <p>A per-app Relock switch decides whether an app locks again when you move away from it, or stays unlocked. Every unlocked app also locks when the Mac sleeps, locks its screen, starts the screen saver or sits idle for 5 minutes. You can change the idle time.</p>
     </article>
     <article class="card">
       <h3>Card only or Blackout</h3>
@@ -68,9 +68,10 @@ permalink: /cahveil/
 <section id="release">
   <h2>Release info</h2>
   <dl class="facts">
-    <dt>Version</dt><dd>0.1.1 (foundation release)</dd>
+    <dt>Version</dt><dd>0.1.2 (foundation release)</dd>
     <dt>Requires</dt><dd>A Mac with Apple silicon (M1 or later) on macOS 13 Ventura or later. Touch ID is optional; the Mac password always works.</dd>
     <dt>Install</dt><dd>Open the DMG and double-click <strong>CahVeil</strong>. It installs itself to Applications.</dd>
+    <dt>Updates</dt><dd>CahVeil asks GitHub once a day whether there is a new version and shows a dot on the shield if there is. The check sends no identifier, and you can turn it off in Settings.</dd>
     <dt>Signing</dt><dd>Ad-hoc signed, not notarized. I don't have a paid Apple Developer account yet.</dd>
     <dt>Source</dt><dd><a href="https://github.com/{{ site.author.github }}/cahveil">github.com/{{ site.author.github }}/cahveil</a></dd>
   </dl>
@@ -109,7 +110,7 @@ permalink: /cahveil/
       <span class="milestone">0.2</span>
       <div>
         <h3>Dependable policy core</h3>
-        <p>One global security profile with <strong>Home</strong>, <strong>Office</strong> and <strong>Strict</strong> presets and per-app overrides. Relock on sleep, wake, screen lock and idle, with per-app relock rules. Launch at login, and the security events store that later features write into.</p>
+        <p>One global security profile with <strong>Home</strong>, <strong>Office</strong> and <strong>Strict</strong> presets and per-app overrides. Per-app relock rules and launch at login. Relock on sleep, screen lock and idle, and the local security events store, already arrived in 0.1.2.</p>
       </div>
     </li>
     <li>
