@@ -15,7 +15,7 @@
   link: /cahveil/
   repo: cahveil
   tags: [macOS, Swift, SwiftUI, Touch ID, Security]
-  status: v0.1.0
+  status: v0.1.1
 
 - name: Microsoft AutoUpdate Remover
   summary: A reversible macOS tool that switches off Microsoft AutoUpdate for Office, keeps a backup so updates can be turned back on, and sets a monthly Patch Tuesday reminder so security fixes still get installed on your schedule.
