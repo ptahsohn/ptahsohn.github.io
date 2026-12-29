@@ -12,7 +12,7 @@ permalink: /cahveil/
     unlock with Touch ID or your Mac password.
   </p>
   <p>
-    <a class="button" href="https://github.com/{{ site.author.github }}/cahveil/releases/latest">Download 0.1.2</a>
+    <a class="button" href="https://github.com/{{ site.author.github }}/cahveil/releases/latest">Download 0.2.0</a>
     <a class="button ghost" href="https://github.com/{{ site.author.github }}/cahveil">View source</a>
   </p>
   <ul class="tags">
@@ -36,7 +36,7 @@ permalink: /cahveil/
 </section>
 
 <section id="features">
-  <h2>What 0.1.2 does</h2>
+  <h2>What 0.2.0 does</h2>
   <div class="cards">
     <article class="card">
       <h3>Hides locked apps</h3>
@@ -60,7 +60,7 @@ permalink: /cahveil/
     </article>
     <article class="card">
       <h3>Menu bar panel</h3>
-      <p>Add and remove protected apps, flip their switches and pause protection from one compact panel. There is no Dock icon.</p>
+      <p>Add and remove protected apps, flip their switches and pause protection from one compact panel. There is no Dock icon. CahVeil opens by itself when you log in; you can turn that off in Settings.</p>
     </article>
   </div>
 </section>
@@ -68,10 +68,10 @@ permalink: /cahveil/
 <section id="release">
   <h2>Release info</h2>
   <dl class="facts">
-    <dt>Version</dt><dd>0.1.2 (foundation release)</dd>
+    <dt>Version</dt><dd>0.2.0</dd>
     <dt>Requires</dt><dd>A Mac with Apple silicon (M1 or later) on macOS 13 Ventura or later. Touch ID is optional; the Mac password always works.</dd>
     <dt>Install</dt><dd>Open the DMG and double-click <strong>CahVeil</strong>. It installs itself to Applications.</dd>
-    <dt>Updates</dt><dd>CahVeil asks GitHub once a day whether there is a new version and shows a dot on the shield if there is. The check sends no identifier, and you can turn it off in Settings.</dd>
+    <dt>Updates</dt><dd>From 0.2.0 on, CahVeil downloads new versions from GitHub, checks their signature and installs them when you press <strong>Restart</strong> and approve. The daily check sends no identifier. With Automatic updates off, nothing downloads until you ask. If you have 0.1.2 or older, install 0.2.0 by hand.</dd>
     <dt>Signing</dt><dd>Ad-hoc signed, not notarized. I don't have a paid Apple Developer account yet.</dd>
     <dt>Source</dt><dd><a href="https://github.com/{{ site.author.github }}/cahveil">github.com/{{ site.author.github }}/cahveil</a></dd>
   </dl>
@@ -89,6 +89,7 @@ permalink: /cahveil/
 
   <h3>Honest limits</h3>
   <ul class="highlights">
+    <li>After a restart, a protected app that macOS reopens can be on screen for a moment before CahVeil is up and locks it.</li>
     <li>CahVeil keeps casual eyes out of your apps. It does not protect against an administrator, someone with root, or malware running as you.</li>
     <li>Notification previews from a locked app can still appear. Turn previews off in macOS Notification settings for the apps you protect.</li>
     <li>Face and voice unlock are not in this release. Touch ID and your Mac password are the only ways in.</li>
@@ -109,8 +110,8 @@ permalink: /cahveil/
     <li>
       <span class="milestone">0.2</span>
       <div>
-        <h3>Dependable policy core</h3>
-        <p>One global security profile with <strong>Home</strong>, <strong>Office</strong> and <strong>Strict</strong> presets and per-app overrides. Per-app relock rules and launch at login. Relock on sleep, screen lock and idle, and the local security events store, already arrived in 0.1.2.</p>
+        <h3>Dependable policy core <span class="status">In progress</span></h3>
+        <p>Already here: relock on sleep, screen lock and idle, the local security events store, opening at login, and updates inside the app. Still to come: one global security profile with <strong>Home</strong>, <strong>Office</strong> and <strong>Strict</strong> presets, per-app overrides and per-app relock rules.</p>
       </div>
     </li>
     <li>
